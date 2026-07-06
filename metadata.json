@@ -1,0 +1,6 @@
+{
+  "name": "Son-Kul Kyrgyz Cuisine",
+  "description": "An authentic Kyrgyz nomadic restaurant in Charlotte, NC, featuring traditional hand-made Besh-Barmak, steamed Manty, and an interactive AI dining guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
